@@ -16,6 +16,9 @@ shipping: every project here has tests, a real README and CI.
 - **[NetDiag](https://github.com/razvanwir/NetDiag)** — network
   diagnostic CLI for L1 support: DNS, ping, TCP ports, HTTP and TLS
   certificate checks with a ticket-ready report. 30 tests.
+- **[UpWatch](https://github.com/razvanwir/UpWatch)** — concurrent
+  uptime checker in **Go**: HTTP(S) + TCP status, latency and TLS
+  expiry warnings, watch mode and JSON output.
 
 ## What I'm learning
 
