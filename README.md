@@ -1,32 +1,35 @@
-# Hi, I'm Razvan 👋
+# Razvan
 
-Aspiring **L1 IT support** specialist from Bucharest, Romania, building
-small, honest tools for networking and troubleshooting. I learn by
-shipping: every project here has tests, a real README and CI.
+Aspiring L1 IT support specialist from Romania. I build small
+command-line tools for network and support work, in Python, Go and
+JavaScript. Each one ships with tests and documentation, and runs on
+Windows and Linux.
+
+Portfolio: https://razvanwir.netlify.app
 
 ## Projects
 
-- **[NetSweep](https://github.com/razvanwir/NetSweep)** — async network
-  scanner in Python: port scanning (TCP/UDP), service + version
-  detection, banner grabbing, SSL analysis, DNS enumeration.
-  Installable with pipx, 45 tests.
-- **[LogLens](https://github.com/razvanwir/LogLens)** — log analyzer
-  CLI: parses app, syslog and Apache/Nginx access logs, groups
-  repeated errors, hourly timeline and HTTP stats. 24 tests.
-- **[NetDiag](https://github.com/razvanwir/NetDiag)** — network
-  diagnostic CLI for L1 support: DNS, ping, TCP ports, HTTP and TLS
-  certificate checks with a ticket-ready report. 30 tests.
-- **[UpWatch](https://github.com/razvanwir/UpWatch)** — concurrent
-  uptime checker in **Go**: HTTP(S) + TCP status, latency and TLS
-  expiry warnings, watch mode and JSON output.
+| Project | What it does | Version | Tests |
+| --- | --- | --- | --- |
+| [NetSweep](https://github.com/razvanwir/NetSweep) | Async network scanner: TCP/UDP port scanning, service and version detection, banner grabbing, TLS checks, DNS enumeration | 1.3.3 | 56 |
+| [NetDiag](https://github.com/razvanwir/NetDiag) | One-command host diagnostics for L1 tickets: DNS, ping, TCP, HTTP, TLS expiry, ticket-ready verdict | 0.1.2 | 64 |
+| [LogLens](https://github.com/razvanwir/LogLens) | Log analyzer: app, syslog and Apache/Nginx logs, grouped errors, hourly timeline, HTTP stats | 0.1.2 | 54 |
+| [UpWatch](https://github.com/razvanwir/UpWatch) | Concurrent uptime checker in Go: HTTP(S) and TCP status, latency, TLS expiry warnings, watch mode, JSON output | 0.1.2 | 25 |
+| [GeoQuiz România](https://github.com/razvanwir/GeoQuiz) | Geography quiz on the real county map: multiplayer race, global leaderboard. Play it: https://razvanwir-geoquiz.netlify.app | live | 92 |
 
-## What I'm learning
-
-- IT support fundamentals: ticketing, escalation, Windows/Microsoft 365
-- Networking: TCP/IP, DNS, DHCP, VPN, subnetting (CCNA path)
-- Python automation for repetitive support tasks
+290+ automated tests across these projects.
 
 ## Currently
 
-Looking for a **remote L1 IT support / helpdesk** role (English +
-Romanian). Reach me here on GitHub.
+- Preparing for the bacalaureat in summer 2027 (Romanian, history,
+  geography), humanities profile.
+- Looking for a remote L1 IT support role. English and Romanian.
+- Learning networking fundamentals: TCP/IP, DNS, DHCP, VPN,
+  subnetting.
+
+## Elsewhere
+
+- Portfolio: https://razvanwir.netlify.app
+- Instagram: [@razvanwir](https://www.instagram.com/razvanwir)
+- Steam: [razvanwir SKINS](https://steamcommunity.com/id/100deaths)
+  (level 65 — Counter-Strike 2, Farming Simulator 25, Assetto Corsa)
