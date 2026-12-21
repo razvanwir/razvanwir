@@ -1,4 +1,4 @@
-# Razvan
+![razvan@lab](profile-terminal.svg)
 
 Aspiring L1 IT support specialist from Romania. I build small
 command-line tools for network and support work, in Python, Go and
