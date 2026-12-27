@@ -16,11 +16,11 @@ Portfolio: https://razvanwir.pages.dev
 | [LogLens](https://github.com/razvanwir/LogLens) | Log analyzer: app, syslog and Apache/Nginx logs, grouped errors, hourly timeline, HTTP stats, grep filtering | 0.1.3 |
 | [UpWatch](https://github.com/razvanwir/UpWatch) | Concurrent uptime checker in Go: HTTP(S) and TCP status, latency, TLS expiry warnings, watch mode, JSON output, retries | 0.1.3 |
 | [SysSnap](https://github.com/razvanwir/SysSnap) | System snapshot for support tickets in C#: hostname, OS, uptime, disks, network, top processes (optional), Markdown output | 0.1.1 |
-| [pidledger](https://github.com/razvanwir/pidledger) | Process ledger for malware analysis in a lab: parent/child tree, command lines, hashes, connections per PID, PID-reuse and parent/image-change events, JSONL timeline | 0.1.0 |
-| [bootdiff](https://github.com/razvanwir/bootdiff) | Autostart/persistence snapshot and diff: Run keys, services, scheduled tasks, systemd, cron — what was added since last time | 0.1.0 |
-| [lockoutsrc](https://github.com/razvanwir/lockoutsrc) | Finds the source of AD account lockouts from exported 4740/4625 events: caller machine, timeline, logon type | 0.1.0 |
-| [gwflip](https://github.com/razvanwir/gwflip) | Watches the default gateway in Go and logs every change with a timestamp: ISP failover, VPN leaks, flip alerts | 0.1.0 |
-| [gguffit](https://github.com/razvanwir/gguffit) | Estimates VRAM for local GGUF/Ollama models: weights plus KV cache per context length, largest context that fits your GPU | 0.1.0 |
+| [pidledger](https://github.com/razvanwir/pidledger) | Process ledger for malware analysis in a lab: parent/child tree, command lines, hashes, connections per PID, PID-reuse and parent/image-change events, JSONL timeline, report summaries | 0.2.0 |
+| [bootdiff](https://github.com/razvanwir/bootdiff) | Autostart/persistence snapshot and diff: Run keys, services, scheduled tasks, systemd, cron — what was added since last time, --only filters | 0.2.0 |
+| [lockoutsrc](https://github.com/razvanwir/lockoutsrc) | Finds the source of AD account lockouts from exported 4740/4625 events: caller machine, timeline, logon type, --since/--until/--source filters | 0.2.0 |
+| [gwflip](https://github.com/razvanwir/gwflip) | Watches the default gateway in Go and logs every change with a timestamp: ISP failover, VPN leaks, flip alerts, JSON report | 0.2.0 |
+| [gguffit](https://github.com/razvanwir/gguffit) | Estimates VRAM for local GGUF/Ollama models: weights plus KV cache per context length, largest context that fits your GPU, desktop VRAM reserve | 0.2.0 |
 | [GeoQuiz România](https://github.com/razvanwir/GeoQuiz) | Geography quiz on the real county map: multiplayer race, global leaderboard. Play it: https://razvanwir-geoquiz.pages.dev | live |
 
 ## Currently
