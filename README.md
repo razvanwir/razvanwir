@@ -12,16 +12,16 @@ Portfolio: https://razvanwir.pages.dev
 
 | Project | What it does | Version |
 | --- | --- | --- |
-| [NetSweep](https://github.com/razvanwir/NetSweep) | Async network scanner: TCP/UDP port scanning, service and version detection, banner grabbing, TLS checks, DNS enumeration | 1.4.0 |
-| [NetDiag](https://github.com/razvanwir/NetDiag) | One-command host diagnostics for L1 tickets: DNS, ping, TCP, HTTP, TLS expiry, ticket-ready verdict | 0.2.0 |
-| [LogLens](https://github.com/razvanwir/LogLens) | Log analyzer: app, syslog and Apache/Nginx logs, grouped errors, hourly timeline, HTTP stats, grep filtering | 0.2.0 |
-| [UpWatch](https://github.com/razvanwir/UpWatch) | Concurrent uptime checker in Go: HTTP(S) and TCP status, latency, TLS expiry warnings, watch mode, JSON output, retries | 0.2.0 |
-| [SysSnap](https://github.com/razvanwir/SysSnap) | System snapshot for support tickets in C#: hostname, OS, uptime, disks, network, top processes (optional), Markdown output | 0.2.0 |
-| [pidledger](https://github.com/razvanwir/pidledger) | Process ledger for malware analysis in a lab: parent/child tree, command lines, hashes, connections per PID, PID-reuse and parent/image-change events, JSONL timeline | 0.3.0 |
-| [bootdiff](https://github.com/razvanwir/bootdiff) | Autostart/persistence snapshot and diff: Run keys, services, scheduled tasks, systemd, cron — what was added since last time | 0.3.0 |
-| [lockoutsrc](https://github.com/razvanwir/lockoutsrc) | Finds the source of AD account lockouts from exported 4740/4625 events: caller machine, timeline, logon type | 0.3.0 |
-| [gwflip](https://github.com/razvanwir/gwflip) | Watches the default gateway in Go and logs every change with a timestamp: ISP failover, VPN leaks, JSON report | 0.3.0 |
-| [gguffit](https://github.com/razvanwir/gguffit) | Estimates VRAM for local GGUF/Ollama models: weights plus KV cache per context length, largest context that fits your GPU | 0.3.0 |
+| [NetSweep](https://github.com/razvanwir/NetSweep) | Async network scanner: TCP/UDP port scanning, service and version detection, banner grabbing, TLS checks, DNS enumeration | 1.4.1 |
+| [NetDiag](https://github.com/razvanwir/NetDiag) | One-command host diagnostics for L1 tickets: DNS, ping, TCP, HTTP, TLS expiry, ticket-ready verdict | 0.2.1 |
+| [LogLens](https://github.com/razvanwir/LogLens) | Log analyzer: app, syslog and Apache/Nginx logs, grouped errors, hourly timeline, HTTP stats, grep filtering | 0.2.1 |
+| [UpWatch](https://github.com/razvanwir/UpWatch) | Concurrent uptime checker in Go: HTTP(S) and TCP status, latency, TLS expiry warnings, watch mode, JSON output, retries | 0.2.1 |
+| [SysSnap](https://github.com/razvanwir/SysSnap) | System snapshot for support tickets in C#: hostname, OS, uptime, disks, network, top processes (optional), Markdown output | 0.2.1 |
+| [pidledger](https://github.com/razvanwir/pidledger) | Process ledger for malware analysis in a lab: parent/child tree, command lines, hashes, connections per PID, PID-reuse and parent/image-change events, JSONL timeline | 0.3.1 |
+| [bootdiff](https://github.com/razvanwir/bootdiff) | Autostart/persistence snapshot and diff: Run keys, services, scheduled tasks, systemd, cron — what was added since last time | 0.3.1 |
+| [lockoutsrc](https://github.com/razvanwir/lockoutsrc) | Finds the source of AD account lockouts from exported 4740/4625 events: caller machine, timeline, logon type | 0.3.1 |
+| [gwflip](https://github.com/razvanwir/gwflip) | Watches the default gateway in Go and logs every change with a timestamp: ISP failover, VPN leaks, JSON report | 0.3.1 |
+| [gguffit](https://github.com/razvanwir/gguffit) | Estimates VRAM for local GGUF/Ollama models: weights plus KV cache per context length, largest context that fits your GPU | 0.3.1 |
 | [GeoQuiz România](https://github.com/razvanwir/GeoQuiz) | Geography quiz on the real county map, web-only in the browser: difficulty levels, 50/50, multiplayer race, global leaderboard. Play it: https://razvanwir-geoquiz.pages.dev | 1.6.0 (web) |
 
 ## Currently
